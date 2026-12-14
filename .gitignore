@@ -1,0 +1,48 @@
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Model weights & exported models
+*.h5
+*.pth
+*.onnx
+*.pkl
+*.pt
+*.ckpt
+
+# Arsip & file besar
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Dataset mentah (unduh manual, tidak diunggah)
+AFLW2000-3D/
+aflw2000/
+MPIIFaceGaze/
+mpiifacegaze/
+ColumbiaGaze/
+columbia_gaze_data_set/
+
+# Working copy di root repo; versi terpilih ada di notebooks/
+/*.ipynb
+/*.xlsx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Log
+*.log
